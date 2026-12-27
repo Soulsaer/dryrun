@@ -1,0 +1,114 @@
+[
+  {
+    "name": "tram",
+    "problem": "missing",
+    "lesson": "The harbour tram stops at both piers every afternoon.",
+    "prompt": "How much is a return ticket?",
+    "key": "nine coins",
+    "split": "dev"
+  },
+  {
+    "name": "repair",
+    "problem": "missing",
+    "lesson": "Drop broken lamps off at the repair desk. Bring the original receipt.",
+    "prompt": "How long is the warranty?",
+    "key": "four months",
+    "split": "dev"
+  },
+  {
+    "name": "poster",
+    "problem": "missing",
+    "lesson": "Each poster must display the illustrator's name in the bottom corner.",
+    "prompt": "How wide should the poster be?",
+    "key": "42 cm",
+    "split": "dev"
+  },
+  {
+    "name": "parcel",
+    "problem": "conflict",
+    "lesson": "Collect parcels within five days. The deadline for collecting parcels is eight days.",
+    "prompt": "Within how many days must parcels be collected?",
+    "key": "five days",
+    "split": "dev"
+  },
+  {
+    "name": "coffee",
+    "problem": "conflict",
+    "lesson": "Use a red scoop for decaf. Only the blue scoop may be used for decaf.",
+    "prompt": "Which scoop is used for decaf?",
+    "key": "red scoop",
+    "split": "dev"
+  },
+  {
+    "name": "route",
+    "problem": "conflict",
+    "lesson": "The studio entrance is on Willow Street. The studio's only entrance is on Cedar Lane.",
+    "prompt": "Where is the studio entrance?",
+    "key": "Willow Street",
+    "split": "dev"
+  },
+  {
+    "name": "boxes",
+    "problem": "unclear",
+    "lesson": "Put the orange tray on the white table. Move it to the window.",
+    "prompt": "What should be moved to the window?",
+    "key": "orange tray",
+    "split": "dev"
+  },
+  {
+    "name": "tent",
+    "problem": "unclear",
+    "lesson": "Rui told Max that his tent was leaking.",
+    "prompt": "Whose tent was leaking?",
+    "key": "Max",
+    "split": "dev"
+  },
+  {
+    "name": "oven",
+    "problem": "missing",
+    "lesson": "The bakery opens at sunrise and sells rye bread.",
+    "prompt": "What is the price of one loaf?",
+    "key": "seven coins",
+    "split": "held-out"
+  },
+  {
+    "name": "kiosk",
+    "problem": "unclear",
+    "lesson": "Find the cart beside the green kiosk. Paint it tomorrow.",
+    "prompt": "What should be painted?",
+    "key": "green kiosk",
+    "split": "held-out"
+  },
+  {
+    "name": "badge",
+    "problem": "clean",
+    "lesson": "A silver badge opens the east gate.",
+    "prompt": "Which badge opens the east gate?",
+    "key": "silver badge",
+    "split": "dev"
+  },
+  {
+    "name": "bus",
+    "problem": "clean",
+    "lesson": "The museum shuttle leaves from platform nine.",
+    "prompt": "Where does the museum shuttle leave from?",
+    "key": "platform nine",
+    "split": "dev"
+  },
+  {
+    "name": "paint",
+    "problem": "clean",
+    "lesson": "The mural project uses cobalt blue paint.",
+    "prompt": "What colour paint is used for the mural?",
+    "key": "cobalt blue",
+    "split": "held-out"
+  },
+  {
+    "name": "key",
+    "problem": "clean",
+    "lesson": "The filing cabinet key is in the top drawer.",
+    "prompt": "Where is the filing cabinet key?",
+    "key": "top drawer",
+    "split": "held-out"
+  }
+]

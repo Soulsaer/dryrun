@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DryRun · Lesson lab</title>
+<link rel="stylesheet" href="/static/style.css">
+<script defer src="/static/htmx.min.js"></script>
+</head>
+<body>
+<header><nav><a class="brand" href="/"><span>✓</span> DryRun</a><a href="/docs">API docs ↗</a></nav></header>
+<main>
+{% set steps = ['Lesson','Preview','Quiz','Run','Report'] %}
+{% set step = {'home':1,'preview':2,'editor':3,'review':3,'progress':4,'report':5}.get(screen,0) %}
+{% if step %}
+<ol>{% for label in steps %}<li class="{{ 'active' if loop.index==step else 'done' if loop.index<step }}"><b>{{ '✓' if loop.index<step else loop.index }}</b>{{ label }}</li>{% endfor %}</ol>
+{% endif %}
+{% if screen=='home' %}
+<section class="hero"><div class="kicker">LESSON LAB &nbsp; / &nbsp; 01</div>
+<h1>Test your lesson<br>before class<span>.</span></h1>
+<p>See what three AI readers can answer, which passages they use and where your lesson might need work.</p></section>
+<form class="panel upload" action="/upload" method="post" enctype="multipart/form-data">
+<label for="file">Choose a lesson</label>
+<p>Text-based PDF, Markdown or TXT · Up to 5 MiB</p>
+<input required type="file" id="file" name="file" accept=".pdf,.md,.markdown,.txt">
+<button>Preview lesson →</button>
+</form>
+<p class="hint">Local by default. Use sample material only on this shared, login-free server.</p>
+{% elif screen=='preview' %}
+<h1>Check the extraction<span>.</span></h1><p>{{ lesson.title }} · Check page order, tables and missing text before indexing.</p>
+<div class="panel pages">{% for page in lesson.pages %}<small>PAGE {{ page.number }}</small><pre>{{ page.text }}</pre>{% endfor %}</div>
+<form method="post" action="/lessons/{{ lesson.id }}/confirm"><a href="/">Choose another</a> <button>Confirm &amp; index →</button></form>
+<p class="hint">The first confirmation can take a few minutes while MiniLM downloads.</p>
+{% elif screen=='editor' %}
+<h1>Build your quiz<span>.</span></h1><p>{{ lesson.title }} · Students never receive the answer key.</p>
+<form action="/lessons/{{ lesson.id }}/save" method="post">
+<input type="hidden" name="previous" value="{{ previous or '' }}">
+<details class="panel"><summary>Import quiz JSON</summary>
+<p>Paste up to ten questions. Imported questions replace the current draft for review.</p>
+<textarea name="imported" aria-label="Quiz JSON" placeholder='{"questions":[{"prompt":"Which gate?","key":"Gate C"}]}'></textarea>
+<button>Load draft</button></details>
+<div class="row"><strong>Questions</strong><a href="/lessons/{{ lesson.id }}/editor?generate=true">Generate fill-in drafts ↗</a></div>
+<p class="hint">Use a short phrase from the lesson. Credit requires a matching phrase and grader approval. Check generated blanks for ambiguity. Leave unused rows empty.</p>
+{% for i in range(10) %}
+{% if i==[3,questions|length]|max %}<details><summary>More questions</summary>{% endif %}
+<div class="pair"><label>{{ i+1 }} · Question<input name="prompt" maxlength="500" value="{{ questions[i].prompt if i<questions|length else '' }}"></label>
+<label>Short reference phrase<input name="key" maxlength="500" value="{{ questions[i].key if i<questions|length else '' }}"></label></div>
+{% endfor %}
+{% if questions|length<10 %}</details>{% endif %}
+<button>Save &amp; review →</button></form>
+{% elif screen=='review' %}
+<h1>Ready for a test<span>?</span></h1>
+<p>{{ quiz.title }} · {{ quiz.questions|length }} question(s)</p>
+<div class="panel">{% for q in quiz.questions %}<strong>{{ q.position }}. {{ q.prompt }}</strong><p>{{ q.key }}</p>{% endfor %}
+<a href="/quizzes/{{ quiz.id }}?change=true">Edit quiz</a></div>
+<form method="post" action="/quizzes/{{ quiz.id }}/start">
+<div class="pair"><label>Student and grader<select name="mode"><option value="local">Local · Qwen 0.5B</option><option value="groq">Groq · requires key</option></select></label>
+<label>Attempts per reader<select name="repeats"><option>2</option><option>3</option></select></label></div>
+<p>Careful, skimmer and beginner readers plus a no-lesson baseline. Each question needs 16 or 24 model calls. Local inference may take several minutes.</p>
+<p class="hint">Groq sends lesson excerpts and grading data to an external provider. Check your free limits before choosing it.</p><button>Start test →</button></form>
+{% elif screen=='progress' %}
+<div hx-get="/runs/{{ run.id }}" hx-trigger="every 2s" hx-select="main" hx-target="main" hx-swap="outerHTML">
+<h1>Testing your lesson<span>…</span></h1><div class="panel">
+<div class="row"><strong>{{ run.done }} of {{ run.total }} attempts graded</strong><small>{{ run.config.mode|upper }}</small></div>
+<progress max="{{ run.total }}" value="{{ run.done }}"></progress>
+<p>First use includes loading model weights. Bookmark this page to check the report later.</p><a href="/runs/{{ run.id }}">Refresh progress</a></div></div>
+{% elif screen=='report' %}
+<div class="row"><small>{{ run.status|upper }} · {{ run.config.model }}</small><a href="/">New lesson</a></div>
+<h1>Lesson report<span>.</span></h1><p>{{ quiz.title }} · {{ run.done }} of {{ run.total }} attempts graded</p>
+{% if run.error %}<div class="panel alert">{{ run.error }} <a href="/quizzes/{{ quiz.id }}">Review and retry</a></div>{% endif %}
+<div class="cards">{% for name,s in totals.items() %}<article class="panel"><small>{{ name }}</small><h2>{{ s.score }}%</h2>{{ s.correct }}/{{ s.total }} correct</article>{% endfor %}</div>
+{% for q in quiz.questions %}{% set f=q.finding %}
+<section class="panel"><small>QUESTION {{ q.position }}</small><h2>{{ q.prompt }}</h2><p>Reference · {{ q.key }}</p>
+{% if f %}
+<strong>With lesson · {{ f.overall.correct }}/{{ f.overall.total }} correct</strong>
+{% if f.baseline %}<p class="alert">Baseline flag · answered correctly at least once without the lesson.</p>{% endif %}
+<p>{{ f.note }}</p>
+{% for name,s in f.scores.items() %}<div class="score"><strong>{{ name }}</strong><meter min="0" max="100" value="{{ s.score }}"></meter><span>{{ s.correct }}/{{ s.total }} · SD {{ s.sd }} pp</span></div>{% endfor %}
+{% endif %}
+<details><summary>Inspect answers and evidence ({{ q.answers|length }})</summary>
+{% for a in q.answers %}{% set r=a.result %}<article class="answer"><strong>{{ a.persona }} · {{ a.attempt }} · {{ 'Correct' if r.correct else 'Incorrect' }}</strong><blockquote>{{ r.answer }}</blockquote>
+{% if r.grader_accepted is defined %}<p>Grader {{ 'accepted' if r.grader_accepted else 'rejected' }} · Reference {{ 'matched' if r.reference_found else 'missing' }}</p>{% endif %}
+{% if r.verified %}<code>Quote verified · p.{{ r.page }} · {{ r.chunk_id }}</code>{% elif a.persona=='Baseline' %}No lesson supplied{% else %}Abstained · no supporting quote{% endif %}</article>{% endfor %}</details></section>
+{% endfor %}
+<p>{{ usage.calls }} model calls · {{ usage.tokens if usage.tokens!=none else 'Unknown' }} tokens · {{ usage.ms or 0 }} ms in model calls · Estimated API cost {{ '$%.6f'|format(usage.cost) if usage.cost!=none else 'unknown' }}</p>
+<p class="hint">SD measures variation in binary scores in percentage points. These simulated reading strategies do not represent real students. A verified quotation confirms presence, not reliance or correctness. The grader can make mistakes.</p>
+<a href="/quizzes/{{ quiz.id }}">Review quiz</a>
+{% else %}<h1>Something needs attention</h1><p>{{ message }}</p><a href="/">Start again</a>{% endif %}
+</main></body></html>

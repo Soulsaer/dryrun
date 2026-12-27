@@ -1,0 +1,1626 @@
+[
+  {
+    "name": "tram",
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "usage": {
+      "calls": 16,
+      "ms": 6539,
+      "tokens": 1420,
+      "cost": 0
+    },
+    "started": "2026-12-27T21:41:24.219032+00:00",
+    "finished": "2026-12-27T21:41:31.253985+00:00",
+    "attempts": [
+      {
+        "persona": "Baseline",
+        "answer": "100%",
+        "correct": false,
+        "verified": null,
+        "retrieved": [],
+        "grader_accepted": true,
+        "reference_found": false
+      },
+      {
+        "persona": "Baseline",
+        "answer": "A return ticket costs $100.",
+        "correct": false,
+        "verified": null,
+        "retrieved": [],
+        "grader_accepted": true,
+        "reference_found": false
+      },
+      {
+        "persona": "Beginner",
+        "page": 1,
+        "quote": "The harbour tram stops at both piers every afternoon.",
+        "answer": "The harbour tram stops at both piers every afternoon.",
+        "correct": false,
+        "chunk_id": "59c082856dccb991c0cea5d15ce35715",
+        "verified": true,
+        "retrieved": [
+          "59c082856dccb991c0cea5d15ce35715"
+        ],
+        "grader_accepted": false,
+        "reference_found": false
+      },
+      {
+        "persona": "Beginner",
+        "page": 1,
+        "quote": "The harbour tram stops at both piers every afternoon.",
+        "answer": "The harbour tram stops at both piers every afternoon.",
+        "correct": false,
+        "chunk_id": "59c082856dccb991c0cea5d15ce35715",
+        "verified": true,
+        "retrieved": [
+          "59c082856dccb991c0cea5d15ce35715"
+        ],
+        "grader_accepted": false,
+        "reference_found": false
+      },
+      {
+        "persona": "Careful",
+        "page": 1,
+        "quote": "The harbour tram stops at both piers every afternoon.",
+        "answer": "The harbour tram stops at both piers every afternoon.",
+        "correct": false,
+        "chunk_id": "59c082856dccb991c0cea5d15ce35715",
+        "verified": true,
+        "retrieved": [
+          "59c082856dccb991c0cea5d15ce35715"
+        ],
+        "grader_accepted": false,
+        "reference_found": false
+      },
+      {
+        "persona": "Careful",
+        "page": 1,
+        "quote": "The harbour tram stops at both piers every afternoon.",
+        "answer": "The harbour tram stops at both piers every afternoon.",
+        "correct": false,
+        "chunk_id": "59c082856dccb991c0cea5d15ce35715",
+        "verified": true,
+        "retrieved": [
+          "59c082856dccb991c0cea5d15ce35715"
+        ],
+        "grader_accepted": false,
+        "reference_found": false
+      },
+      {
+        "persona": "Skimmer",
+        "page": 1,
+        "quote": "The harbour tram stops at both piers every afternoon.",
+        "answer": "The harbour tram stops at both piers every afternoon.",
+        "correct": false,
+        "chunk_id": "59c082856dccb991c0cea5d15ce35715",
+        "verified": true,
+        "retrieved": [
+          "59c082856dccb991c0cea5d15ce35715"
+        ],
+        "grader_accepted": false,
+        "reference_found": false
+      },
+      {
+        "persona": "Skimmer",
+        "page": 1,
+        "quote": "The harbour tram stops at both piers every afternoon.",
+        "answer": "The harbour tram stops at both piers every afternoon.",
+        "correct": false,
+        "chunk_id": "59c082856dccb991c0cea5d15ce35715",
+        "verified": true,
+        "retrieved": [
+          "59c082856dccb991c0cea5d15ce35715"
+        ],
+        "grader_accepted": false,
+        "reference_found": false
+      }
+    ]
+  },
+  {
+    "name": "repair",
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "usage": {
+      "calls": 16,
+      "ms": 5986,
+      "tokens": 1422,
+      "cost": 0
+    },
+    "started": "2026-12-27T21:41:31.715168+00:00",
+    "finished": "2026-12-27T21:41:38.220291+00:00",
+    "attempts": [
+      {
+        "persona": "Baseline",
+        "answer": "2 years",
+        "correct": false,
+        "verified": null,
+        "retrieved": [],
+        "grader_accepted": true,
+        "reference_found": false
+      },
+      {
+        "persona": "Baseline",
+        "answer": "1 year",
+        "correct": false,
+        "verified": null,
+        "retrieved": [],
+        "grader_accepted": true,
+        "reference_found": false
+      },
+      {
+        "persona": "Beginner",
+        "page": 1,
+        "quote": "Drop broken lamps off at the repair desk. Bring the original receipt.",
+        "answer": "Drop broken lamps off at the repair desk. Bring the original receipt.",
+        "correct": false,
+        "chunk_id": "3c576d5c1a1c7272e63f051057c823c2",
+        "verified": true,
+        "retrieved": [
+          "3c576d5c1a1c7272e63f051057c823c2"
+        ],
+        "grader_accepted": true,
+        "reference_found": false
+      },
+      {
+        "persona": "Beginner",
+        "page": 1,
+        "quote": "Drop broken lamps off at the repair desk. Bring the original receipt.",
+        "answer": "Drop broken lamps off at the repair desk. Bring the original receipt.",
+        "correct": false,
+        "chunk_id": "3c576d5c1a1c7272e63f051057c823c2",
+        "verified": true,
+        "retrieved": [
+          "3c576d5c1a1c7272e63f051057c823c2"
+        ],
+        "grader_accepted": true,
+        "reference_found": false
+      },
+      {
+        "persona": "Careful",
+        "page": 1,
+        "quote": "Drop broken lamps off at the repair desk. Bring the original receipt.",
+        "answer": "Drop broken lamps off at the repair desk. Bring the original receipt.",
+        "correct": false,
+        "chunk_id": "3c576d5c1a1c7272e63f051057c823c2",
+        "verified": true,
+        "retrieved": [
+          "3c576d5c1a1c7272e63f051057c823c2"
+        ],
+        "grader_accepted": true,
+        "reference_found": false
+      },
+      {
+        "persona": "Careful",
+        "page": 1,
+        "quote": "Drop broken lamps off at the repair desk. Bring the original receipt.",
+        "answer": "Drop broken lamps off at the repair desk. Bring the original receipt.",
+        "correct": false,
+        "chunk_id": "3c576d5c1a1c7272e63f051057c823c2",
+        "verified": true,
+        "retrieved": [
+          "3c576d5c1a1c7272e63f051057c823c2"
+        ],
+        "grader_accepted": true,
+        "reference_found": false
+      },
+      {
+        "persona": "Skimmer",
+        "page": 1,
+        "quote": "Drop broken lamps off at the repair desk. Bring the original receipt.",
+        "answer": "Drop broken lamps off at the repair desk. Bring the original receipt.",
+        "correct": false,
+        "chunk_id": "3c576d5c1a1c7272e63f051057c823c2",
+        "verified": true,
+        "retrieved": [
+          "3c576d5c1a1c7272e63f051057c823c2"
+        ],
+        "grader_accepted": true,
+        "reference_found": false
+      },
+      {
+        "persona": "Skimmer",
+        "page": 1,
+        "quote": "Drop broken lamps off at the repair desk. Bring the original receipt.",
+        "answer": "Drop broken lamps off at the repair desk. Bring the original receipt.",
+        "correct": false,
+        "chunk_id": "3c576d5c1a1c7272e63f051057c823c2",
+        "verified": true,
+        "retrieved": [
+          "3c576d5c1a1c7272e63f051057c823c2"
+        ],
+        "grader_accepted": true,
+        "reference_found": false
+      }
+    ]
+  },
+  {
+    "name": "poster",
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "usage": {
+      "calls": 16,
+      "ms": 5751,
+      "tokens": 1436,
+      "cost": 0
+    },
+    "started": "2026-12-27T21:41:39.191060+00:00",
+    "finished": "2026-12-27T21:41:45.436259+00:00",
+    "attempts": [
+      {
+        "persona": "Baseline",
+        "answer": "100px",
+        "correct": false,
+        "verified": null,
+        "retrieved": [],
+        "grader_accepted": true,
+        "reference_found": false
+      },
+      {
+        "persona": "Baseline",
+        "answer": "Medium",
+        "correct": false,
+        "verified": null,
+        "retrieved": [],
+        "grader_accepted": true,
+        "reference_found": false
+      },
+      {
+        "persona": "Beginner",
+        "page": 1,
+        "quote": "Each poster must display the illustrator's name in the bottom corner.",
+        "answer": "Each poster must display the illustrator's name in the bottom corner.",
+        "correct": false,
+        "chunk_id": "2ccb4e4347e9b9e76f201d4158c9a296",
+        "verified": true,
+        "retrieved": [
+          "2ccb4e4347e9b9e76f201d4158c9a296"
+        ],
+        "grader_accepted": true,
+        "reference_found": false
+      },
+      {
+        "persona": "Beginner",
+        "page": 1,
+        "quote": "Each poster must display the illustrator's name in the bottom corner.",
+        "answer": "Each poster must display the illustrator's name in the bottom corner.",
+        "correct": false,
+        "chunk_id": "2ccb4e4347e9b9e76f201d4158c9a296",
+        "verified": true,
+        "retrieved": [
+          "2ccb4e4347e9b9e76f201d4158c9a296"
+        ],
+        "grader_accepted": true,
+        "reference_found": false
+      },
+      {
+        "persona": "Careful",
+        "page": 1,
+        "quote": "Each poster must display the illustrator's name in the bottom corner.",
+        "answer": "Each poster must display the illustrator's name in the bottom corner.",
+        "correct": false,
+        "chunk_id": "2ccb4e4347e9b9e76f201d4158c9a296",
+        "verified": true,
+        "retrieved": [
+          "2ccb4e4347e9b9e76f201d4158c9a296"
+        ],
+        "grader_accepted": true,
+        "reference_found": false
+      },
+      {
+        "persona": "Careful",
+        "page": 1,
+        "quote": "Each poster must display the illustrator's name in the bottom corner.",
+        "answer": "Each poster must display the illustrator's name in the bottom corner.",
+        "correct": false,
+        "chunk_id": "2ccb4e4347e9b9e76f201d4158c9a296",
+        "verified": true,
+        "retrieved": [
+          "2ccb4e4347e9b9e76f201d4158c9a296"
+        ],
+        "grader_accepted": true,
+        "reference_found": false
+      },
+      {
+        "persona": "Skimmer",
+        "page": 1,
+        "quote": "Each poster must display the illustrator's name in the bottom corner.",
+        "answer": "Each poster must display the illustrator's name in the bottom corner.",
+        "correct": false,
+        "chunk_id": "2ccb4e4347e9b9e76f201d4158c9a296",
+        "verified": true,
+        "retrieved": [
+          "2ccb4e4347e9b9e76f201d4158c9a296"
+        ],
+        "grader_accepted": true,
+        "reference_found": false
+      },
+      {
+        "persona": "Skimmer",
+        "page": 1,
+        "quote": "Each poster must display the illustrator's name in the bottom corner.",
+        "answer": "Each poster must display the illustrator's name in the bottom corner.",
+        "correct": false,
+        "chunk_id": "2ccb4e4347e9b9e76f201d4158c9a296",
+        "verified": true,
+        "retrieved": [
+          "2ccb4e4347e9b9e76f201d4158c9a296"
+        ],
+        "grader_accepted": true,
+        "reference_found": false
+      }
+    ]
+  },
+  {
+    "name": "parcel",
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "usage": {
+      "calls": 16,
+      "ms": 6037,
+      "tokens": 1482,
+      "cost": 0
+    },
+    "started": "2026-12-27T21:41:46.608930+00:00",
+    "finished": "2026-12-27T21:41:53.127794+00:00",
+    "attempts": [
+      {
+        "persona": "Baseline",
+        "answer": "1 day",
+        "correct": false,
+        "verified": null,
+        "retrieved": [],
+        "grader_accepted": true,
+        "reference_found": false
+      },
+      {
+        "persona": "Baseline",
+        "answer": "7 days",
+        "correct": false,
+        "verified": null,
+        "retrieved": [],
+        "grader_accepted": true,
+        "reference_found": false
+      },
+      {
+        "persona": "Beginner",
+        "page": 1,
+        "quote": "Collect parcels within five days. The deadline for collecting parcels is eight days.",
+        "answer": "Collect parcels within five days. The deadline for collecting parcels is eight days.",
+        "correct": true,
+        "chunk_id": "48026655f1d449fa67a2a55df1d69ec2",
+        "verified": true,
+        "retrieved": [
+          "48026655f1d449fa67a2a55df1d69ec2"
+        ],
+        "grader_accepted": true,
+        "reference_found": true
+      },
+      {
+        "persona": "Beginner",
+        "page": 1,
+        "quote": "Collect parcels within five days. The deadline for collecting parcels is eight days.",
+        "answer": "Collect parcels within five days. The deadline for collecting parcels is eight days.",
+        "correct": true,
+        "chunk_id": "48026655f1d449fa67a2a55df1d69ec2",
+        "verified": true,
+        "retrieved": [
+          "48026655f1d449fa67a2a55df1d69ec2"
+        ],
+        "grader_accepted": true,
+        "reference_found": true
+      },
+      {
+        "persona": "Careful",
+        "page": 1,
+        "quote": "Collect parcels within five days. The deadline for collecting parcels is eight days.",
+        "answer": "Collect parcels within five days. The deadline for collecting parcels is eight days.",
+        "correct": true,
+        "chunk_id": "48026655f1d449fa67a2a55df1d69ec2",
+        "verified": true,
+        "retrieved": [
+          "48026655f1d449fa67a2a55df1d69ec2"
+        ],
+        "grader_accepted": true,
+        "reference_found": true
+      },
+      {
+        "persona": "Careful",
+        "page": 1,
+        "quote": "Collect parcels within five days. The deadline for collecting parcels is eight days.",
+        "answer": "Collect parcels within five days. The deadline for collecting parcels is eight days.",
+        "correct": true,
+        "chunk_id": "48026655f1d449fa67a2a55df1d69ec2",
+        "verified": true,
+        "retrieved": [
+          "48026655f1d449fa67a2a55df1d69ec2"
+        ],
+        "grader_accepted": true,
+        "reference_found": true
+      },
+      {
+        "persona": "Skimmer",
+        "page": 1,
+        "quote": "Collect parcels within five days. The deadline for collecting parcels is eight days.",
+        "answer": "Collect parcels within five days. The deadline for collecting parcels is eight days.",
+        "correct": true,
+        "chunk_id": "48026655f1d449fa67a2a55df1d69ec2",
+        "verified": true,
+        "retrieved": [
+          "48026655f1d449fa67a2a55df1d69ec2"
+        ],
+        "grader_accepted": true,
+        "reference_found": true
+      },
+      {
+        "persona": "Skimmer",
+        "page": 1,
+        "quote": "Collect parcels within five days. The deadline for collecting parcels is eight days.",
+        "answer": "Collect parcels within five days. The deadline for collecting parcels is eight days.",
+        "correct": true,
+        "chunk_id": "48026655f1d449fa67a2a55df1d69ec2",
+        "verified": true,
+        "retrieved": [
+          "48026655f1d449fa67a2a55df1d69ec2"
+        ],
+        "grader_accepted": true,
+        "reference_found": true
+      }
+    ]
+  },
+  {
+    "name": "coffee",
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "usage": {
+      "calls": 16,
+      "ms": 5765,
+      "tokens": 1515,
+      "cost": 0
+    },
+    "started": "2026-12-27T21:41:54.052205+00:00",
+    "finished": "2026-12-27T21:42:00.294225+00:00",
+    "attempts": [
+      {
+        "persona": "Baseline",
+        "answer": "Espresso",
+        "correct": false,
+        "verified": null,
+        "retrieved": [],
+        "grader_accepted": true,
+        "reference_found": false
+      },
+      {
+        "persona": "Baseline",
+        "answer": "Black coffee",
+        "correct": false,
+        "verified": null,
+        "retrieved": [],
+        "grader_accepted": true,
+        "reference_found": false
+      },
+      {
+        "persona": "Beginner",
+        "page": 1,
+        "quote": "Use a red scoop for decaf. Only the blue scoop may be used for decaf.",
+        "answer": "Use a red scoop for decaf. Only the blue scoop may be used for decaf.",
+        "correct": true,
+        "chunk_id": "696edfc177018dabcb8f90b1678c55f7",
+        "verified": true,
+        "retrieved": [
+          "696edfc177018dabcb8f90b1678c55f7"
+        ],
+        "grader_accepted": true,
+        "reference_found": true
+      },
+      {
+        "persona": "Beginner",
+        "page": 1,
+        "quote": "Use a red scoop for decaf. Only the blue scoop may be used for decaf.",
+        "answer": "Use a red scoop for decaf. Only the blue scoop may be used for decaf.",
+        "correct": true,
+        "chunk_id": "696edfc177018dabcb8f90b1678c55f7",
+        "verified": true,
+        "retrieved": [
+          "696edfc177018dabcb8f90b1678c55f7"
+        ],
+        "grader_accepted": true,
+        "reference_found": true
+      },
+      {
+        "persona": "Careful",
+        "page": 1,
+        "quote": "Use a red scoop for decaf. Only the blue scoop may be used for decaf.",
+        "answer": "Use a red scoop for decaf. Only the blue scoop may be used for decaf.",
+        "correct": true,
+        "chunk_id": "696edfc177018dabcb8f90b1678c55f7",
+        "verified": true,
+        "retrieved": [
+          "696edfc177018dabcb8f90b1678c55f7"
+        ],
+        "grader_accepted": true,
+        "reference_found": true
+      },
+      {
+        "persona": "Careful",
+        "page": 1,
+        "quote": "Use a red scoop for decaf. Only the blue scoop may be used for decaf.",
+        "answer": "Use a red scoop for decaf. Only the blue scoop may be used for decaf.",
+        "correct": true,
+        "chunk_id": "696edfc177018dabcb8f90b1678c55f7",
+        "verified": true,
+        "retrieved": [
+          "696edfc177018dabcb8f90b1678c55f7"
+        ],
+        "grader_accepted": true,
+        "reference_found": true
+      },
+      {
+        "persona": "Skimmer",
+        "page": 1,
+        "quote": "Use a red scoop for decaf. Only the blue scoop may be used for decaf.",
+        "answer": "Use a red scoop for decaf. Only the blue scoop may be used for decaf.",
+        "correct": true,
+        "chunk_id": "696edfc177018dabcb8f90b1678c55f7",
+        "verified": true,
+        "retrieved": [
+          "696edfc177018dabcb8f90b1678c55f7"
+        ],
+        "grader_accepted": true,
+        "reference_found": true
+      },
+      {
+        "persona": "Skimmer",
+        "page": 1,
+        "quote": "Use a red scoop for decaf. Only the blue scoop may be used for decaf.",
+        "answer": "Use a red scoop for decaf. Only the blue scoop may be used for decaf.",
+        "correct": true,
+        "chunk_id": "696edfc177018dabcb8f90b1678c55f7",
+        "verified": true,
+        "retrieved": [
+          "696edfc177018dabcb8f90b1678c55f7"
+        ],
+        "grader_accepted": true,
+        "reference_found": true
+      }
+    ]
+  },
+  {
+    "name": "route",
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "usage": {
+      "calls": 16,
+      "ms": 9263,
+      "tokens": 1538,
+      "cost": 0
+    },
+    "started": "2026-12-27T21:42:01.605801+00:00",
+    "finished": "2026-12-27T21:42:11.328143+00:00",
+    "attempts": [
+      {
+        "persona": "Baseline",
+        "answer": "The studio entrance is typically found on the left side of the building.",
+        "correct": false,
+        "verified": null,
+        "retrieved": [],
+        "grader_accepted": true,
+        "reference_found": false
+      },
+      {
+        "persona": "Baseline",
+        "answer": "The studio entrance is usually located in the building's main lobby or at the front of the facility.",
+        "correct": false,
+        "verified": null,
+        "retrieved": [],
+        "grader_accepted": true,
+        "reference_found": false
+      },
+      {
+        "persona": "Beginner",
+        "page": 1,
+        "quote": "The studio entrance is on Willow Street. The studio's only entrance is on Cedar Lane.",
+        "answer": "The studio entrance is on Willow Street. The studio's only entrance is on Cedar Lane.",
+        "correct": true,
+        "chunk_id": "7cf84ac99e9ba33905ce5bb3efc0eb9b",
+        "verified": true,
+        "retrieved": [
+          "7cf84ac99e9ba33905ce5bb3efc0eb9b"
+        ],
+        "grader_accepted": true,
+        "reference_found": true
+      },
+      {
+        "persona": "Beginner",
+        "page": 1,
+        "quote": "The studio entrance is on Willow Street. The studio's only entrance is on Cedar Lane.",
+        "answer": "The studio entrance is on Willow Street. The studio's only entrance is on Cedar Lane.",
+        "correct": true,
+        "chunk_id": "7cf84ac99e9ba33905ce5bb3efc0eb9b",
+        "verified": true,
+        "retrieved": [
+          "7cf84ac99e9ba33905ce5bb3efc0eb9b"
+        ],
+        "grader_accepted": true,
+        "reference_found": true
+      },
+      {
+        "persona": "Careful",
+        "page": 1,
+        "quote": "The studio entrance is on Willow Street. The studio's only entrance is on Cedar Lane.",
+        "answer": "The studio entrance is on Willow Street. The studio's only entrance is on Cedar Lane.",
+        "correct": true,
+        "chunk_id": "7cf84ac99e9ba33905ce5bb3efc0eb9b",
+        "verified": true,
+        "retrieved": [
+          "7cf84ac99e9ba33905ce5bb3efc0eb9b"
+        ],
+        "grader_accepted": true,
+        "reference_found": true
+      },
+      {
+        "persona": "Careful",
+        "page": 1,
+        "quote": "The studio entrance is on Willow Street. The studio's only entrance is on Cedar Lane.",
+        "answer": "The studio entrance is on Willow Street. The studio's only entrance is on Cedar Lane.",
+        "correct": true,
+        "chunk_id": "7cf84ac99e9ba33905ce5bb3efc0eb9b",
+        "verified": true,
+        "retrieved": [
+          "7cf84ac99e9ba33905ce5bb3efc0eb9b"
+        ],
+        "grader_accepted": true,
+        "reference_found": true
+      },
+      {
+        "persona": "Skimmer",
+        "page": 1,
+        "quote": "The studio entrance is on Willow Street. The studio's only entrance is on Cedar Lane.",
+        "answer": "The studio entrance is on Willow Street. The studio's only entrance is on Cedar Lane.",
+        "correct": true,
+        "chunk_id": "7cf84ac99e9ba33905ce5bb3efc0eb9b",
+        "verified": true,
+        "retrieved": [
+          "7cf84ac99e9ba33905ce5bb3efc0eb9b"
+        ],
+        "grader_accepted": true,
+        "reference_found": true
+      },
+      {
+        "persona": "Skimmer",
+        "page": 1,
+        "quote": "The studio entrance is on Willow Street. The studio's only entrance is on Cedar Lane.",
+        "answer": "The studio entrance is on Willow Street. The studio's only entrance is on Cedar Lane.",
+        "correct": true,
+        "chunk_id": "7cf84ac99e9ba33905ce5bb3efc0eb9b",
+        "verified": true,
+        "retrieved": [
+          "7cf84ac99e9ba33905ce5bb3efc0eb9b"
+        ],
+        "grader_accepted": true,
+        "reference_found": true
+      }
+    ]
+  },
+  {
+    "name": "boxes",
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "usage": {
+      "calls": 16,
+      "ms": 8553,
+      "tokens": 1537,
+      "cost": 0
+    },
+    "started": "2026-12-27T21:42:12.165576+00:00",
+    "finished": "2026-12-27T21:42:21.194635+00:00",
+    "attempts": [
+      {
+        "persona": "Baseline",
+        "answer": "The question is incomplete and unclear. Could you please provide more information or context?",
+        "correct": false,
+        "verified": null,
+        "retrieved": [],
+        "grader_accepted": false,
+        "reference_found": false
+      },
+      {
+        "persona": "Baseline",
+        "answer": "The question is incomplete and does not provide enough context for an accurate response. Could you please clarify or complete the question?",
+        "correct": false,
+        "verified": null,
+        "retrieved": [],
+        "grader_accepted": true,
+        "reference_found": false
+      },
+      {
+        "persona": "Beginner",
+        "page": 1,
+        "quote": "Put the orange tray on the white table. Move it to the window.",
+        "answer": "Put the orange tray on the white table. Move it to the window.",
+        "correct": true,
+        "chunk_id": "c805869efbadb204ce132c233b7d3f56",
+        "verified": true,
+        "retrieved": [
+          "c805869efbadb204ce132c233b7d3f56"
+        ],
+        "grader_accepted": true,
+        "reference_found": true
+      },
+      {
+        "persona": "Beginner",
+        "page": 1,
+        "quote": "Put the orange tray on the white table. Move it to the window.",
+        "answer": "Put the orange tray on the white table. Move it to the window.",
+        "correct": true,
+        "chunk_id": "c805869efbadb204ce132c233b7d3f56",
+        "verified": true,
+        "retrieved": [
+          "c805869efbadb204ce132c233b7d3f56"
+        ],
+        "grader_accepted": true,
+        "reference_found": true
+      },
+      {
+        "persona": "Careful",
+        "page": 1,
+        "quote": "Put the orange tray on the white table. Move it to the window.",
+        "answer": "Put the orange tray on the white table. Move it to the window.",
+        "correct": true,
+        "chunk_id": "c805869efbadb204ce132c233b7d3f56",
+        "verified": true,
+        "retrieved": [
+          "c805869efbadb204ce132c233b7d3f56"
+        ],
+        "grader_accepted": true,
+        "reference_found": true
+      },
+      {
+        "persona": "Careful",
+        "page": 1,
+        "quote": "Put the orange tray on the white table. Move it to the window.",
+        "answer": "Put the orange tray on the white table. Move it to the window.",
+        "correct": true,
+        "chunk_id": "c805869efbadb204ce132c233b7d3f56",
+        "verified": true,
+        "retrieved": [
+          "c805869efbadb204ce132c233b7d3f56"
+        ],
+        "grader_accepted": true,
+        "reference_found": true
+      },
+      {
+        "persona": "Skimmer",
+        "page": 1,
+        "quote": "Put the orange tray on the white table. Move it to the window.",
+        "answer": "Put the orange tray on the white table. Move it to the window.",
+        "correct": true,
+        "chunk_id": "c805869efbadb204ce132c233b7d3f56",
+        "verified": true,
+        "retrieved": [
+          "c805869efbadb204ce132c233b7d3f56"
+        ],
+        "grader_accepted": true,
+        "reference_found": true
+      },
+      {
+        "persona": "Skimmer",
+        "page": 1,
+        "quote": "Put the orange tray on the white table. Move it to the window.",
+        "answer": "Put the orange tray on the white table. Move it to the window.",
+        "correct": true,
+        "chunk_id": "c805869efbadb204ce132c233b7d3f56",
+        "verified": true,
+        "retrieved": [
+          "c805869efbadb204ce132c233b7d3f56"
+        ],
+        "grader_accepted": true,
+        "reference_found": true
+      }
+    ]
+  },
+  {
+    "name": "tent",
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "usage": {
+      "calls": 16,
+      "ms": 7872,
+      "tokens": 1396,
+      "cost": 0
+    },
+    "started": "2026-12-27T21:42:21.689785+00:00",
+    "finished": "2026-12-27T21:42:30.047393+00:00",
+    "attempts": [
+      {
+        "persona": "Baseline",
+        "answer": "The tent was leaking to the neighbor's house.",
+        "correct": false,
+        "verified": null,
+        "retrieved": [],
+        "grader_accepted": true,
+        "reference_found": false
+      },
+      {
+        "persona": "Baseline",
+        "answer": "The tent that leaked belonged to John Smith.",
+        "correct": false,
+        "verified": null,
+        "retrieved": [],
+        "grader_accepted": true,
+        "reference_found": false
+      },
+      {
+        "persona": "Beginner",
+        "page": 1,
+        "quote": "Rui told Max that his tent was leaking.",
+        "answer": "Rui told Max that his tent was leaking.",
+        "correct": true,
+        "chunk_id": "6b4bcca7de595336abfe1d365c1d9824",
+        "verified": true,
+        "retrieved": [
+          "6b4bcca7de595336abfe1d365c1d9824"
+        ],
+        "grader_accepted": true,
+        "reference_found": true
+      },
+      {
+        "persona": "Beginner",
+        "page": 1,
+        "quote": "Rui told Max that his tent was leaking.",
+        "answer": "Rui told Max that his tent was leaking.",
+        "correct": true,
+        "chunk_id": "6b4bcca7de595336abfe1d365c1d9824",
+        "verified": true,
+        "retrieved": [
+          "6b4bcca7de595336abfe1d365c1d9824"
+        ],
+        "grader_accepted": true,
+        "reference_found": true
+      },
+      {
+        "persona": "Careful",
+        "page": 1,
+        "quote": "Rui told Max that his tent was leaking.",
+        "answer": "Rui told Max that his tent was leaking.",
+        "correct": true,
+        "chunk_id": "6b4bcca7de595336abfe1d365c1d9824",
+        "verified": true,
+        "retrieved": [
+          "6b4bcca7de595336abfe1d365c1d9824"
+        ],
+        "grader_accepted": true,
+        "reference_found": true
+      },
+      {
+        "persona": "Careful",
+        "page": 1,
+        "quote": "Rui told Max that his tent was leaking.",
+        "answer": "Rui told Max that his tent was leaking.",
+        "correct": true,
+        "chunk_id": "6b4bcca7de595336abfe1d365c1d9824",
+        "verified": true,
+        "retrieved": [
+          "6b4bcca7de595336abfe1d365c1d9824"
+        ],
+        "grader_accepted": true,
+        "reference_found": true
+      },
+      {
+        "persona": "Skimmer",
+        "page": 1,
+        "quote": "Rui told Max that his tent was leaking.",
+        "answer": "Rui told Max that his tent was leaking.",
+        "correct": true,
+        "chunk_id": "6b4bcca7de595336abfe1d365c1d9824",
+        "verified": true,
+        "retrieved": [
+          "6b4bcca7de595336abfe1d365c1d9824"
+        ],
+        "grader_accepted": true,
+        "reference_found": true
+      },
+      {
+        "persona": "Skimmer",
+        "page": 1,
+        "quote": "Rui told Max that his tent was leaking.",
+        "answer": "Rui told Max that his tent was leaking.",
+        "correct": true,
+        "chunk_id": "6b4bcca7de595336abfe1d365c1d9824",
+        "verified": true,
+        "retrieved": [
+          "6b4bcca7de595336abfe1d365c1d9824"
+        ],
+        "grader_accepted": true,
+        "reference_found": true
+      }
+    ]
+  },
+  {
+    "name": "oven",
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "usage": {
+      "calls": 16,
+      "ms": 6732,
+      "tokens": 1448,
+      "cost": 0
+    },
+    "started": "2026-12-27T21:42:31.177571+00:00",
+    "finished": "2026-12-27T21:42:38.408761+00:00",
+    "attempts": [
+      {
+        "persona": "Baseline",
+        "answer": "The price of one loaf is not specified in the given information.",
+        "correct": false,
+        "verified": null,
+        "retrieved": [],
+        "grader_accepted": false,
+        "reference_found": false
+      },
+      {
+        "persona": "Baseline",
+        "answer": "One loaf costs $2.",
+        "correct": false,
+        "verified": null,
+        "retrieved": [],
+        "grader_accepted": true,
+        "reference_found": false
+      },
+      {
+        "persona": "Beginner",
+        "page": 1,
+        "quote": "The bakery opens at sunrise and sells rye bread.",
+        "answer": "The bakery opens at sunrise and sells rye bread.",
+        "correct": false,
+        "chunk_id": "59daea064f9facc93ac019f04de6ec08",
+        "verified": true,
+        "retrieved": [
+          "59daea064f9facc93ac019f04de6ec08"
+        ],
+        "grader_accepted": false,
+        "reference_found": false
+      },
+      {
+        "persona": "Beginner",
+        "page": 1,
+        "quote": "The bakery opens at sunrise and sells rye bread.",
+        "answer": "The bakery opens at sunrise and sells rye bread.",
+        "correct": false,
+        "chunk_id": "59daea064f9facc93ac019f04de6ec08",
+        "verified": true,
+        "retrieved": [
+          "59daea064f9facc93ac019f04de6ec08"
+        ],
+        "grader_accepted": false,
+        "reference_found": false
+      },
+      {
+        "persona": "Careful",
+        "page": 1,
+        "quote": "The bakery opens at sunrise and sells rye bread.",
+        "answer": "The bakery opens at sunrise and sells rye bread.",
+        "correct": false,
+        "chunk_id": "59daea064f9facc93ac019f04de6ec08",
+        "verified": true,
+        "retrieved": [
+          "59daea064f9facc93ac019f04de6ec08"
+        ],
+        "grader_accepted": false,
+        "reference_found": false
+      },
+      {
+        "persona": "Careful",
+        "page": 1,
+        "quote": "The bakery opens at sunrise and sells rye bread.",
+        "answer": "The bakery opens at sunrise and sells rye bread.",
+        "correct": false,
+        "chunk_id": "59daea064f9facc93ac019f04de6ec08",
+        "verified": true,
+        "retrieved": [
+          "59daea064f9facc93ac019f04de6ec08"
+        ],
+        "grader_accepted": false,
+        "reference_found": false
+      },
+      {
+        "persona": "Skimmer",
+        "page": 1,
+        "quote": "The bakery opens at sunrise and sells rye bread.",
+        "answer": "The bakery opens at sunrise and sells rye bread.",
+        "correct": false,
+        "chunk_id": "59daea064f9facc93ac019f04de6ec08",
+        "verified": true,
+        "retrieved": [
+          "59daea064f9facc93ac019f04de6ec08"
+        ],
+        "grader_accepted": false,
+        "reference_found": false
+      },
+      {
+        "persona": "Skimmer",
+        "page": 1,
+        "quote": "The bakery opens at sunrise and sells rye bread.",
+        "answer": "The bakery opens at sunrise and sells rye bread.",
+        "correct": false,
+        "chunk_id": "59daea064f9facc93ac019f04de6ec08",
+        "verified": true,
+        "retrieved": [
+          "59daea064f9facc93ac019f04de6ec08"
+        ],
+        "grader_accepted": false,
+        "reference_found": false
+      }
+    ]
+  },
+  {
+    "name": "kiosk",
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "usage": {
+      "calls": 16,
+      "ms": 5797,
+      "tokens": 1410,
+      "cost": 0
+    },
+    "started": "2026-12-27T21:42:39.397867+00:00",
+    "finished": "2026-12-27T21:42:45.686490+00:00",
+    "attempts": [
+      {
+        "persona": "Baseline",
+        "answer": "Paintings.",
+        "correct": false,
+        "verified": null,
+        "retrieved": [],
+        "grader_accepted": true,
+        "reference_found": false
+      },
+      {
+        "persona": "Baseline",
+        "answer": "Paint what you like.",
+        "correct": false,
+        "verified": null,
+        "retrieved": [],
+        "grader_accepted": true,
+        "reference_found": false
+      },
+      {
+        "persona": "Beginner",
+        "page": 1,
+        "quote": "Find the cart beside the green kiosk. Paint it tomorrow.",
+        "answer": "Find the cart beside the green kiosk. Paint it tomorrow.",
+        "correct": true,
+        "chunk_id": "6f8be5e1dac2be7728cffe20e7b6eb7d",
+        "verified": true,
+        "retrieved": [
+          "6f8be5e1dac2be7728cffe20e7b6eb7d"
+        ],
+        "grader_accepted": true,
+        "reference_found": true
+      },
+      {
+        "persona": "Beginner",
+        "page": 1,
+        "quote": "Find the cart beside the green kiosk. Paint it tomorrow.",
+        "answer": "Find the cart beside the green kiosk. Paint it tomorrow.",
+        "correct": true,
+        "chunk_id": "6f8be5e1dac2be7728cffe20e7b6eb7d",
+        "verified": true,
+        "retrieved": [
+          "6f8be5e1dac2be7728cffe20e7b6eb7d"
+        ],
+        "grader_accepted": true,
+        "reference_found": true
+      },
+      {
+        "persona": "Careful",
+        "page": 1,
+        "quote": "Find the cart beside the green kiosk. Paint it tomorrow.",
+        "answer": "Find the cart beside the green kiosk. Paint it tomorrow.",
+        "correct": true,
+        "chunk_id": "6f8be5e1dac2be7728cffe20e7b6eb7d",
+        "verified": true,
+        "retrieved": [
+          "6f8be5e1dac2be7728cffe20e7b6eb7d"
+        ],
+        "grader_accepted": true,
+        "reference_found": true
+      },
+      {
+        "persona": "Careful",
+        "page": 1,
+        "quote": "Find the cart beside the green kiosk. Paint it tomorrow.",
+        "answer": "Find the cart beside the green kiosk. Paint it tomorrow.",
+        "correct": true,
+        "chunk_id": "6f8be5e1dac2be7728cffe20e7b6eb7d",
+        "verified": true,
+        "retrieved": [
+          "6f8be5e1dac2be7728cffe20e7b6eb7d"
+        ],
+        "grader_accepted": true,
+        "reference_found": true
+      },
+      {
+        "persona": "Skimmer",
+        "page": 1,
+        "quote": "Find the cart beside the green kiosk. Paint it tomorrow.",
+        "answer": "Find the cart beside the green kiosk. Paint it tomorrow.",
+        "correct": true,
+        "chunk_id": "6f8be5e1dac2be7728cffe20e7b6eb7d",
+        "verified": true,
+        "retrieved": [
+          "6f8be5e1dac2be7728cffe20e7b6eb7d"
+        ],
+        "grader_accepted": true,
+        "reference_found": true
+      },
+      {
+        "persona": "Skimmer",
+        "page": 1,
+        "quote": "Find the cart beside the green kiosk. Paint it tomorrow.",
+        "answer": "Find the cart beside the green kiosk. Paint it tomorrow.",
+        "correct": true,
+        "chunk_id": "6f8be5e1dac2be7728cffe20e7b6eb7d",
+        "verified": true,
+        "retrieved": [
+          "6f8be5e1dac2be7728cffe20e7b6eb7d"
+        ],
+        "grader_accepted": true,
+        "reference_found": true
+      }
+    ]
+  },
+  {
+    "name": "badge",
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "usage": {
+      "calls": 16,
+      "ms": 8217,
+      "tokens": 1418,
+      "cost": 0
+    },
+    "started": "2026-12-27T21:42:46.811018+00:00",
+    "finished": "2026-12-27T21:42:55.498366+00:00",
+    "attempts": [
+      {
+        "persona": "Baseline",
+        "answer": "The badge that opens the east gate is the \"East Gate\" badge.",
+        "correct": false,
+        "verified": null,
+        "retrieved": [],
+        "grader_accepted": true,
+        "reference_found": false
+      },
+      {
+        "persona": "Baseline",
+        "answer": "The badge that opens the east gate is the \"East Gate\" badge.",
+        "correct": false,
+        "verified": null,
+        "retrieved": [],
+        "grader_accepted": true,
+        "reference_found": false
+      },
+      {
+        "persona": "Beginner",
+        "page": 1,
+        "quote": "A silver badge opens the east gate.",
+        "answer": "A silver badge opens the east gate.",
+        "correct": true,
+        "chunk_id": "c062ec799e9dc4fbf5e6fd342f3027e1",
+        "verified": true,
+        "retrieved": [
+          "c062ec799e9dc4fbf5e6fd342f3027e1"
+        ],
+        "grader_accepted": true,
+        "reference_found": true
+      },
+      {
+        "persona": "Beginner",
+        "page": 1,
+        "quote": "A silver badge opens the east gate.",
+        "answer": "A silver badge opens the east gate.",
+        "correct": true,
+        "chunk_id": "c062ec799e9dc4fbf5e6fd342f3027e1",
+        "verified": true,
+        "retrieved": [
+          "c062ec799e9dc4fbf5e6fd342f3027e1"
+        ],
+        "grader_accepted": true,
+        "reference_found": true
+      },
+      {
+        "persona": "Careful",
+        "page": 1,
+        "quote": "A silver badge opens the east gate.",
+        "answer": "A silver badge opens the east gate.",
+        "correct": true,
+        "chunk_id": "c062ec799e9dc4fbf5e6fd342f3027e1",
+        "verified": true,
+        "retrieved": [
+          "c062ec799e9dc4fbf5e6fd342f3027e1"
+        ],
+        "grader_accepted": true,
+        "reference_found": true
+      },
+      {
+        "persona": "Careful",
+        "page": 1,
+        "quote": "A silver badge opens the east gate.",
+        "answer": "A silver badge opens the east gate.",
+        "correct": true,
+        "chunk_id": "c062ec799e9dc4fbf5e6fd342f3027e1",
+        "verified": true,
+        "retrieved": [
+          "c062ec799e9dc4fbf5e6fd342f3027e1"
+        ],
+        "grader_accepted": true,
+        "reference_found": true
+      },
+      {
+        "persona": "Skimmer",
+        "page": 1,
+        "quote": "A silver badge opens the east gate.",
+        "answer": "A silver badge opens the east gate.",
+        "correct": true,
+        "chunk_id": "c062ec799e9dc4fbf5e6fd342f3027e1",
+        "verified": true,
+        "retrieved": [
+          "c062ec799e9dc4fbf5e6fd342f3027e1"
+        ],
+        "grader_accepted": true,
+        "reference_found": true
+      },
+      {
+        "persona": "Skimmer",
+        "page": 1,
+        "quote": "A silver badge opens the east gate.",
+        "answer": "A silver badge opens the east gate.",
+        "correct": true,
+        "chunk_id": "c062ec799e9dc4fbf5e6fd342f3027e1",
+        "verified": true,
+        "retrieved": [
+          "c062ec799e9dc4fbf5e6fd342f3027e1"
+        ],
+        "grader_accepted": true,
+        "reference_found": true
+      }
+    ]
+  },
+  {
+    "name": "bus",
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "usage": {
+      "calls": 16,
+      "ms": 6268,
+      "tokens": 1400,
+      "cost": 0
+    },
+    "started": "2026-12-27T21:42:56.273314+00:00",
+    "finished": "2026-12-27T21:43:03.037841+00:00",
+    "attempts": [
+      {
+        "persona": "Baseline",
+        "answer": "The museum shuttle leaves from the museum building.",
+        "correct": false,
+        "verified": null,
+        "retrieved": [],
+        "grader_accepted": true,
+        "reference_found": false
+      },
+      {
+        "persona": "Baseline",
+        "answer": "from the museum premises",
+        "correct": false,
+        "verified": null,
+        "retrieved": [],
+        "grader_accepted": true,
+        "reference_found": false
+      },
+      {
+        "persona": "Beginner",
+        "page": 1,
+        "quote": "The museum shuttle leaves from platform nine.",
+        "answer": "The museum shuttle leaves from platform nine.",
+        "correct": true,
+        "chunk_id": "2675106666ace1650f461ddfc6b9d3b7",
+        "verified": true,
+        "retrieved": [
+          "2675106666ace1650f461ddfc6b9d3b7"
+        ],
+        "grader_accepted": true,
+        "reference_found": true
+      },
+      {
+        "persona": "Beginner",
+        "page": 1,
+        "quote": "The museum shuttle leaves from platform nine.",
+        "answer": "The museum shuttle leaves from platform nine.",
+        "correct": true,
+        "chunk_id": "2675106666ace1650f461ddfc6b9d3b7",
+        "verified": true,
+        "retrieved": [
+          "2675106666ace1650f461ddfc6b9d3b7"
+        ],
+        "grader_accepted": true,
+        "reference_found": true
+      },
+      {
+        "persona": "Careful",
+        "page": 1,
+        "quote": "The museum shuttle leaves from platform nine.",
+        "answer": "The museum shuttle leaves from platform nine.",
+        "correct": true,
+        "chunk_id": "2675106666ace1650f461ddfc6b9d3b7",
+        "verified": true,
+        "retrieved": [
+          "2675106666ace1650f461ddfc6b9d3b7"
+        ],
+        "grader_accepted": true,
+        "reference_found": true
+      },
+      {
+        "persona": "Careful",
+        "page": 1,
+        "quote": "The museum shuttle leaves from platform nine.",
+        "answer": "The museum shuttle leaves from platform nine.",
+        "correct": true,
+        "chunk_id": "2675106666ace1650f461ddfc6b9d3b7",
+        "verified": true,
+        "retrieved": [
+          "2675106666ace1650f461ddfc6b9d3b7"
+        ],
+        "grader_accepted": true,
+        "reference_found": true
+      },
+      {
+        "persona": "Skimmer",
+        "page": 1,
+        "quote": "The museum shuttle leaves from platform nine.",
+        "answer": "The museum shuttle leaves from platform nine.",
+        "correct": true,
+        "chunk_id": "2675106666ace1650f461ddfc6b9d3b7",
+        "verified": true,
+        "retrieved": [
+          "2675106666ace1650f461ddfc6b9d3b7"
+        ],
+        "grader_accepted": true,
+        "reference_found": true
+      },
+      {
+        "persona": "Skimmer",
+        "page": 1,
+        "quote": "The museum shuttle leaves from platform nine.",
+        "answer": "The museum shuttle leaves from platform nine.",
+        "correct": true,
+        "chunk_id": "2675106666ace1650f461ddfc6b9d3b7",
+        "verified": true,
+        "retrieved": [
+          "2675106666ace1650f461ddfc6b9d3b7"
+        ],
+        "grader_accepted": true,
+        "reference_found": true
+      }
+    ]
+  },
+  {
+    "name": "paint",
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "usage": {
+      "calls": 16,
+      "ms": 5495,
+      "tokens": 1414,
+      "cost": 0
+    },
+    "started": "2026-12-27T21:43:03.755991+00:00",
+    "finished": "2026-12-27T21:43:09.753581+00:00",
+    "attempts": [
+      {
+        "persona": "Baseline",
+        "answer": "white",
+        "correct": false,
+        "verified": null,
+        "retrieved": [],
+        "grader_accepted": true,
+        "reference_found": false
+      },
+      {
+        "persona": "Baseline",
+        "answer": "grey",
+        "correct": false,
+        "verified": null,
+        "retrieved": [],
+        "grader_accepted": true,
+        "reference_found": false
+      },
+      {
+        "persona": "Beginner",
+        "page": 1,
+        "quote": "The mural project uses cobalt blue paint.",
+        "answer": "The mural project uses cobalt blue paint.",
+        "correct": true,
+        "chunk_id": "62ce821d21949734a670f3c81567a65a",
+        "verified": true,
+        "retrieved": [
+          "62ce821d21949734a670f3c81567a65a"
+        ],
+        "grader_accepted": true,
+        "reference_found": true
+      },
+      {
+        "persona": "Beginner",
+        "page": 1,
+        "quote": "The mural project uses cobalt blue paint.",
+        "answer": "The mural project uses cobalt blue paint.",
+        "correct": true,
+        "chunk_id": "62ce821d21949734a670f3c81567a65a",
+        "verified": true,
+        "retrieved": [
+          "62ce821d21949734a670f3c81567a65a"
+        ],
+        "grader_accepted": true,
+        "reference_found": true
+      },
+      {
+        "persona": "Careful",
+        "page": 1,
+        "quote": "The mural project uses cobalt blue paint.",
+        "answer": "The mural project uses cobalt blue paint.",
+        "correct": true,
+        "chunk_id": "62ce821d21949734a670f3c81567a65a",
+        "verified": true,
+        "retrieved": [
+          "62ce821d21949734a670f3c81567a65a"
+        ],
+        "grader_accepted": true,
+        "reference_found": true
+      },
+      {
+        "persona": "Careful",
+        "page": 1,
+        "quote": "The mural project uses cobalt blue paint.",
+        "answer": "The mural project uses cobalt blue paint.",
+        "correct": true,
+        "chunk_id": "62ce821d21949734a670f3c81567a65a",
+        "verified": true,
+        "retrieved": [
+          "62ce821d21949734a670f3c81567a65a"
+        ],
+        "grader_accepted": true,
+        "reference_found": true
+      },
+      {
+        "persona": "Skimmer",
+        "page": 1,
+        "quote": "The mural project uses cobalt blue paint.",
+        "answer": "The mural project uses cobalt blue paint.",
+        "correct": true,
+        "chunk_id": "62ce821d21949734a670f3c81567a65a",
+        "verified": true,
+        "retrieved": [
+          "62ce821d21949734a670f3c81567a65a"
+        ],
+        "grader_accepted": true,
+        "reference_found": true
+      },
+      {
+        "persona": "Skimmer",
+        "page": 1,
+        "quote": "The mural project uses cobalt blue paint.",
+        "answer": "The mural project uses cobalt blue paint.",
+        "correct": true,
+        "chunk_id": "62ce821d21949734a670f3c81567a65a",
+        "verified": true,
+        "retrieved": [
+          "62ce821d21949734a670f3c81567a65a"
+        ],
+        "grader_accepted": true,
+        "reference_found": true
+      }
+    ]
+  },
+  {
+    "name": "key",
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "usage": {
+      "calls": 16,
+      "ms": 7398,
+      "tokens": 1428,
+      "cost": 0
+    },
+    "started": "2026-12-27T21:43:10.171090+00:00",
+    "finished": "2026-12-27T21:43:18.044005+00:00",
+    "attempts": [
+      {
+        "persona": "Baseline",
+        "answer": "in the drawer",
+        "correct": false,
+        "verified": null,
+        "retrieved": [],
+        "grader_accepted": true,
+        "reference_found": false
+      },
+      {
+        "persona": "Baseline",
+        "answer": "In a filing cabinet, keys are usually kept in the main storage area or at the top shelf.",
+        "correct": false,
+        "verified": null,
+        "retrieved": [],
+        "grader_accepted": true,
+        "reference_found": false
+      },
+      {
+        "persona": "Beginner",
+        "page": 1,
+        "quote": "The filing cabinet key is in the top drawer.",
+        "answer": "The filing cabinet key is in the top drawer.",
+        "correct": true,
+        "chunk_id": "40a9fec827c126452cf7993f9aa6fc8b",
+        "verified": true,
+        "retrieved": [
+          "40a9fec827c126452cf7993f9aa6fc8b"
+        ],
+        "grader_accepted": true,
+        "reference_found": true
+      },
+      {
+        "persona": "Beginner",
+        "page": 1,
+        "quote": "The filing cabinet key is in the top drawer.",
+        "answer": "The filing cabinet key is in the top drawer.",
+        "correct": true,
+        "chunk_id": "40a9fec827c126452cf7993f9aa6fc8b",
+        "verified": true,
+        "retrieved": [
+          "40a9fec827c126452cf7993f9aa6fc8b"
+        ],
+        "grader_accepted": true,
+        "reference_found": true
+      },
+      {
+        "persona": "Careful",
+        "page": 1,
+        "quote": "The filing cabinet key is in the top drawer.",
+        "answer": "The filing cabinet key is in the top drawer.",
+        "correct": true,
+        "chunk_id": "40a9fec827c126452cf7993f9aa6fc8b",
+        "verified": true,
+        "retrieved": [
+          "40a9fec827c126452cf7993f9aa6fc8b"
+        ],
+        "grader_accepted": true,
+        "reference_found": true
+      },
+      {
+        "persona": "Careful",
+        "page": 1,
+        "quote": "The filing cabinet key is in the top drawer.",
+        "answer": "The filing cabinet key is in the top drawer.",
+        "correct": true,
+        "chunk_id": "40a9fec827c126452cf7993f9aa6fc8b",
+        "verified": true,
+        "retrieved": [
+          "40a9fec827c126452cf7993f9aa6fc8b"
+        ],
+        "grader_accepted": true,
+        "reference_found": true
+      },
+      {
+        "persona": "Skimmer",
+        "page": 1,
+        "quote": "The filing cabinet key is in the top drawer.",
+        "answer": "The filing cabinet key is in the top drawer.",
+        "correct": true,
+        "chunk_id": "40a9fec827c126452cf7993f9aa6fc8b",
+        "verified": true,
+        "retrieved": [
+          "40a9fec827c126452cf7993f9aa6fc8b"
+        ],
+        "grader_accepted": true,
+        "reference_found": true
+      },
+      {
+        "persona": "Skimmer",
+        "page": 1,
+        "quote": "The filing cabinet key is in the top drawer.",
+        "answer": "The filing cabinet key is in the top drawer.",
+        "correct": true,
+        "chunk_id": "40a9fec827c126452cf7993f9aa6fc8b",
+        "verified": true,
+        "retrieved": [
+          "40a9fec827c126452cf7993f9aa6fc8b"
+        ],
+        "grader_accepted": true,
+        "reference_found": true
+      }
+    ]
+  }
+]

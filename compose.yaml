@@ -16,11 +16,19 @@ services:
       retries: 20
   api:
     build: .
+    env_file: models.env
+    volumes:
+      - models:/data
     depends_on:
       db:
         condition: service_healthy
     environment:
       POSTGRES_HOST: db
+      GROQ_API_KEY: ${GROQ_API_KEY:-}
+      GROQ_MODEL: ${GROQ_MODEL:-}
+      PRICE_MODEL: ${PRICE_MODEL:-}
+      INPUT_USD_PER_MILLION: ${INPUT_USD_PER_MILLION:-0.17}
+      OUTPUT_USD_PER_MILLION: ${OUTPUT_USD_PER_MILLION:-0.36}
       POSTGRES_PORT: 5432
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-local-dryrun-only}
     ports:
@@ -32,3 +40,4 @@ services:
       retries: 10
 volumes:
   pgdata:
+  models:

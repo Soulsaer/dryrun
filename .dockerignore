@@ -1,5 +1,7 @@
 **
 !app/
 !app/**/*.py
+!app/ui/**
+!app/db/*.sql
 !pyproject.toml
 !uv.lock

@@ -1,8 +1,38 @@
 # DryRun
 
-DryRun aims to help teachers find gaps in a lesson before students take a quiz. The planned workflow tests questions against retrieved lesson passages, checks citations and lets teachers review changes before a full re-test.
+DryRun lets teachers test a written lesson before students take a quiz. Three simulated readers select evidence from the lesson. A fourth attempt uses no lesson, so you can see whether a question might be answerable without it.
 
-**Stage 3** adds local semantic search and duplicate review. No Groq key or running database is needed for search.
+## Try the Stage 4 MVP
+
+With Docker Compose and Linux containers, run `docker compose up --build -d --wait` in the repository root. Open [DryRun](http://127.0.0.1:8000/) and upload [library.md](examples/lessons/library.md). On Windows with Docker in Ubuntu use `wsl -d Ubuntu --exec docker compose up --build -d --wait`.
+
+1. Check the extracted text and confirm it. First use downloads pinned MiniLM and Qwen 0.5B weights, about 1.1 GB beyond the container image. Allow several GB of memory for CPU inference. No API key required.
+2. Generate editable fill-in questions, enter your own or paste [sample quiz JSON](examples/library-quiz.json) into Import. Save a short reference phrase directly from the lesson.
+3. Select local inference and two attempts per reader. Bookmark the progress URL to return to the report. Expand answers to review evidence and grading decisions.
+
+The optional Groq mode requires GROQ_API_KEY and GROQ_MODEL in .env and sends excerpts and grading inputs to Groq. Confirm your account limits before use. It has not been live-tested here. The default local mode keeps inference on your computer. Use only trusted sample material and keep the service on loopback. There are no accounts. Uploaded lessons and reports persist in the database.
+
+![A local library lesson report with two attempts per reader](docs/report.jpg)
+
+[90-second demo](docs/demo-script.md) · [Architecture and walkthrough](docs/stage-4.md) · [Interactive API](http://127.0.0.1:8000/docs)
+
+### Evaluation on 14 short lessons
+
+One local Qwen run per lesson, one question each, two attempts per strategy. Each lesson had only one passage. This measures the grading and flagging behaviour more than retrieval. A lesson is flagged when any lesson-based answer fails. The flag alone cannot identify the cause.
+
+| Metric | Recorded result |
+|---|---|
+| Planted problems flagged | 4/10, all four missing facts |
+| Contradictions and ambiguous wording flagged | 0/6 |
+| Clean lessons incorrectly flagged | 0/4 |
+| Raw grader agreement with authored labels | 38/112 |
+| Agreement after reference checks | 76/112 |
+| Average elapsed time per run | 7.32 seconds, excluding upload and indexing |
+| API cost | $0 locally, excluding hardware and electricity |
+
+Four lessons were held out from development. One of their two planted problems was flagged and neither clean lesson was flagged. The labels are AI-authored review judgments for these recordings, without independent teacher validation. A passage must give a unique, unambiguous answer to receive credit under this rubric. The system missed contradictory passages containing the expected phrase. These results fall short of the proposed 75% detection and 85% agreement goals. Treat this as a prototype.
+
+Run `uv run --locked python -m app.evals.mvp` to replay [recordings](app/evals/mvp_results.json). Add `--live` with the local stack running to create 14 new runs and write mvp_live.json. Review fresh answers separately. CI regression floors are 4 detections, zero false positives and 76 matching grades on the recorded fixture. They preserve the measured baseline and do not establish classroom readiness.
 
 ## Search your first lesson
 
@@ -97,19 +127,24 @@ $env:TEST_POSTGRES = "1"
 uv run --locked pytest -W error -q
 ```
 
-Without TEST_POSTGRES=1 the database integration test is skipped. For live edits run `uv run uvicorn app.main:app --reload --port 8001`. This starts a separate API connected to the same local database.
+Without TEST_POSTGRES=1 database integration tests are skipped. For host development run `uv run --extra web --extra search --env-file models.env uvicorn app.main:app --reload --port 8001`. This uses a separate Chroma directory. Upload and confirm fresh lessons there.
 
 ## What runs today
 
 ```mermaid
 flowchart LR
-  Client --> FastAPI
-  FastAPI -->|/health| Process[Process status]
-  FastAPI -->|/health/ready| Psycopg -->|SELECT 1| PostgreSQL
+  Teacher --> HTMX --> FastAPI --> Services
+  Services --> PostgreSQL
+  Services --> MiniLM --> Chroma
+  Chroma --> Readers
+  Services --> Baseline
+  Baseline --> Grader
+  Readers --> Grader
+  Grader --> Report --> Teacher
 ```
 
 [Stage 0 tutorial](docs/stage-0.md) · [CI](.github/workflows/ci.yml) · [MIT](LICENSE)
 
 ## Roadmap and limitations
 
-Stage 4 adds a persistent vector index and an upload-to-report MVP. Publish the MVP before adding agents, checkpoints, budgets, approval and re-testing. Full lesson evaluation is pending. Future AI personas simulate reading strategies. A verified quotation alone cannot establish that a model used or understood it.
+The MVP supports short factual questions. Lesson answers are extractive and the baseline generates free text. This difference limits comparison. Phrase checks can reject valid paraphrases. Verified quotations establish presence only. Reader strategies do not represent real students. Runs execute in one process and cannot resume after interruption. Fix suggestions, approval, re-testing, export and durable checkpoints are planned for later stages.

@@ -6,10 +6,12 @@ dependencies = [
     "fastapi==0.169.0",
     "groq==1.7.0",
     "httpx==0.29.0",
+    "jinja2==3.1.6",
     "psycopg[binary]==3.3.11",
     "pydantic==2.14.4",
     "pydantic-settings==2.16.4",
     "pypdf==7.4.2",
+    "python-multipart==0.0.37",
     "uvicorn==0.58.0",
 ]
 
@@ -24,6 +26,9 @@ classify = [
 search = [
     "sentence-transformers==6.3.0",
     "torch==2.16.0",
+]
+web = [
+    "chromadb==1.5.9",
 ]
 
 [dependency-groups]
