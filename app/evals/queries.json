@@ -1,0 +1,12 @@
+[
+  ["How can I postpone the deadline for returning my novel?", "library.md", "To keep a book longer"],
+  ["What should I do if I misplace my library ID?", "library.md", "If your membership"],
+  ["Where can I work without noise?", "library.md", "Reserve a silent"],
+  ["How many volumes may I check out?", "library.md", "A library card"],
+  ["How does a guest get inside the workshop?", "workshop.md", "A blue pass"],
+  ["Where should I dispose of spare timber pieces?", "workshop.md", "Place leftover"],
+  ["How long can I use the laser machine?", "workshop.md", "Book a laser"],
+  ["When is it safe to transplant tomatoes?", "garden.txt", "Plant tomato"],
+  ["Where do banana skins go?", "garden.txt", "Fruit peels"],
+  ["How do I avoid damaging berries during harvest?", "garden.txt", "Collect ripe"]
+]

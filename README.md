@@ -2,7 +2,27 @@
 
 DryRun aims to help teachers find gaps in a lesson before students take a quiz. The planned workflow tests questions against retrieved lesson passages, checks citations and lets teachers review changes before a full re-test.
 
-**Stage 2** compares two local failure classifiers. The terminal student chat and FastAPI health checks remain available.
+**Stage 3** adds local semantic search and duplicate review. No Groq key or running database is needed for search.
+
+## Search your first lesson
+
+From the repository root use uv 0.14.0. On this Windows machine replace `uv` with `.\.tools\bin\uv.exe` if needed. The first run downloads CPU dependencies and MiniLM. The model ID and pinned revision are in models.env.
+
+```powershell
+uv run --locked --extra search --env-file models.env python -m app.cli.search "Where do banana skins go?" --duplicates
+uv run --locked --extra search --env-file models.env python -m app.cli.search "Can I keep my book longer?" examples/lessons/library.md --top 1
+```
+
+Omit filenames to search three sample lessons. Pass one or more local PDF, Markdown or TXT paths after the query for your own examples. Use UTF-8 text or text-based PDFs only. Limits are 5 MiB and 200,000 extracted characters per file, 100 PDF pages and 500 total chunks. Use trusted local files while the PDF parser runs in-process. The CLI skips blank pages and cannot read scans, images or encrypted PDFs.
+
+On the 15 sample passages, MiniLM retrieved the designated passage first for 8/10 questions and in the top three and top five for 10/10. The two misses at rank one concerned lost library cards and borrowing limits. The test set is small and each question has one labelled target. Duplicate review found one repeated paragraph and one paraphrase at 0.874 cosine similarity. No files were edited.
+
+```powershell
+uv run --locked --extra search --env-file models.env python -m app.evals.search
+python -m app.evals.search --replay
+```
+
+The first command runs inference. Add `--record` only to replace the recorded scores. The second replays them with Python 3.13. CI requires Recall@1 of at least 80% and Recall@5 of at least 85%. See [Stage 3 notes](docs/stage-3.md).
 
 ## Compare failure diagnoses
 
@@ -92,4 +112,4 @@ flowchart LR
 
 ## Roadmap and limitations
 
-Stages 3–4 add semantic search and an upload-to-report MVP. Publish the MVP before adding agents, checkpoints, budgets, approval and re-testing. Full lesson evaluation is pending. Future AI personas simulate reading strategies. A verified quotation alone cannot establish that a model used or understood it.
+Stage 4 adds a persistent vector index and an upload-to-report MVP. Publish the MVP before adding agents, checkpoints, budgets, approval and re-testing. Full lesson evaluation is pending. Future AI personas simulate reading strategies. A verified quotation alone cannot establish that a model used or understood it.
