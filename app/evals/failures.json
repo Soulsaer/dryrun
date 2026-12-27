@@ -1,0 +1,110 @@
+[
+  {
+    "id": "F1",
+    "split": "dev",
+    "lesson": "The ferry sails daily from Pier 9.",
+    "question": "How much does one ticket cost?",
+    "key": "4 coins",
+    "answer": "The fare is not given.",
+    "label": "missing content"
+  },
+  {
+    "id": "F2",
+    "split": "dev",
+    "lesson": "The red box goes on the green box. Move it to the shelf.",
+    "question": "Which box moves to the shelf?",
+    "key": "Red",
+    "answer": "Green",
+    "label": "unclear wording"
+  },
+  {
+    "id": "F3",
+    "split": "dev",
+    "lesson": "Only Mira and Teo share first place with 18 points each.",
+    "question": "Who is the sole winner?",
+    "key": "Mira",
+    "answer": "They tied.",
+    "label": "bad question"
+  },
+  {
+    "id": "F4",
+    "split": "dev",
+    "lesson": "The workshop starts at 9 am and ends at noon.",
+    "question": "When does the workshop start?",
+    "key": "9 am",
+    "answer": "Noon",
+    "label": "model error"
+  },
+  {
+    "id": "F5",
+    "split": "dev",
+    "lesson": "Each seed tray needs water every morning.",
+    "question": "How many millilitres of water does a tray need?",
+    "key": "50 ml",
+    "answer": "The amount isn't stated.",
+    "label": "missing content"
+  },
+  {
+    "id": "F6",
+    "split": "dev",
+    "lesson": "Return books within seven days. The return deadline for books is ten days.",
+    "question": "How many days may I keep a book?",
+    "key": "Seven",
+    "answer": "Ten",
+    "label": "unclear wording"
+  },
+  {
+    "id": "F7",
+    "split": "dev",
+    "lesson": "The only valid badges are silver and gold.",
+    "question": "Which valid badge should I choose, red or blue?",
+    "key": "Red",
+    "answer": "Neither",
+    "label": "bad question"
+  },
+  {
+    "id": "F8",
+    "split": "dev",
+    "lesson": "The shuttle stops at Gate C only.",
+    "question": "Which gate serves the shuttle?",
+    "key": "Gate C",
+    "answer": "Gate B",
+    "label": "model error"
+  },
+  {
+    "id": "F9",
+    "split": "held-out",
+    "lesson": "Paint the bench outdoors and wear gloves.",
+    "question": "How long should the paint dry?",
+    "key": "Two hours",
+    "answer": "I cannot find a drying time.",
+    "label": "missing content"
+  },
+  {
+    "id": "F10",
+    "split": "held-out",
+    "lesson": "Asha handed Nia her notebook.",
+    "question": "Whose notebook was it?",
+    "key": "Asha's",
+    "answer": "Nia's",
+    "label": "unclear wording"
+  },
+  {
+    "id": "F11",
+    "split": "held-out",
+    "lesson": "The studio is open on Mondays and Tuesdays.",
+    "question": "Which single day is the studio open each week?",
+    "key": "Monday",
+    "answer": "There are two open days.",
+    "label": "bad question"
+  },
+  {
+    "id": "F12",
+    "split": "held-out",
+    "lesson": "Store all samples in the purple cabinet.",
+    "question": "Where should samples be stored?",
+    "key": "Purple cabinet",
+    "answer": "Orange cabinet",
+    "label": "model error"
+  }
+]

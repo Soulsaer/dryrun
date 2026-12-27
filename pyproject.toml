@@ -12,6 +12,15 @@ dependencies = [
     "uvicorn==0.58.0",
 ]
 
+[project.optional-dependencies]
+classify = [
+    "huggingface-hub==2.8.0",
+    "protobuf==7.37.1",
+    "sentencepiece==0.2.3",
+    "torch==2.16.0",
+    "transformers==5.27.1",
+]
+
 [dependency-groups]
 dev = [
     "httpx2==2.18.2",
@@ -28,3 +37,11 @@ line-length = 100
 
 [tool.ruff.lint]
 extend-select = ["I", "UP", "B"]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+torch = [{ index = "pytorch-cpu", marker = "sys_platform != 'darwin'" }]
