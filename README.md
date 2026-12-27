@@ -2,7 +2,25 @@
 
 DryRun aims to help teachers find gaps in a lesson before students take a quiz. The planned workflow tests questions against retrieved lesson passages, checks citations and lets teachers review changes before a full re-test.
 
-**Stage 0** provides a running FastAPI service, PostgreSQL and automated health checks. No model keys, student data or paid services are needed.
+**Stage 1** adds terminal student chat alongside the FastAPI service and PostgreSQL health checks.
+
+## Try the student chat
+
+From the repository root with uv installed, run the offline walkthrough. Replies, counts and prices are simulated.
+
+```powershell
+uv run --locked python -m app.cli.chat --demo
+```
+
+For live chat, verify your [Groq free limits](https://console.groq.com/settings/limits) first. Paid accounts may incur charges. Copy .env.example to .env only if .env is absent. Add a [Groq key](https://console.groq.com/keys) locally and review GROQ_MODEL and the [standard rates](https://console.groq.com/docs/model/openai/gpt-oss-20b). Keep .env private. The local terminal reads this file directly. Docker is optional for chat.
+
+```powershell
+uv run --locked python -m app.cli.chat
+```
+
+Send one line at a time. Use fictional examples because messages and summaries go to Groq. Try “A blue pass opens the lab. Which pass do you need?” then “When does it close?” Use /reset to clear memory and /quit to leave. Usage includes summary calls. Estimates use configured standard prices and may differ from billing.
+
+[Stage 1 tutorial and exercise](docs/stage-1.md)
 
 ## Start locally
 
@@ -49,4 +67,4 @@ flowchart LR
 
 ## Roadmap and limitations
 
-Stages 1–4 add terminal chat, failure classification, semantic search and an upload-to-report MVP. Publish the MVP before adding agents, checkpoints, budgets, approval and re-testing. No lesson evaluations have run yet. Future AI personas simulate reading strategies. A verified quotation alone cannot establish that a model used or understood it.
+Stages 2–4 add failure classification, semantic search and an upload-to-report MVP. Publish the MVP before adding agents, checkpoints, budgets, approval and re-testing. No lesson evaluations have run yet. Future AI personas simulate reading strategies. A verified quotation alone cannot establish that a model used or understood it.
